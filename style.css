@@ -1,0 +1,142 @@
+body{
+    margin:0;
+    min-height:100vh;
+    font-family: arial, sans-serif;
+    padding-bottom: 120px;
+}
+
+
+.navbar{
+    position:absolute
+    float:left;
+    margin: 20px;
+}
+
+.navbar-second{
+    float:right;
+}
+
+.nav-item{
+    text-decoration: none;
+    color:black;
+    margin-right: 15px;
+}
+
+.nav-item:hover{
+    text-decoration: underline;
+}    
+
+.main{
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top:120px;
+}
+
+.input-area{
+    margin-top: 15px ;
+}
+
+.input-box{
+    width: 584px;
+    height: 46px;
+    border-radius: 24px;
+    border: 1px solid #dfe1e5;
+    padding-left:40px;
+    padding-right:40px;
+}
+
+.search-icon{
+    position: relative;
+    left: 40px;
+    color: #9aa0a6;
+}
+
+.mic-icon{
+    position: relative;
+    right: 100px;
+    color: #9aa0a6;
+}
+
+.keyboard-icon{
+    position: relative;
+    right: 120px;
+    color: #9aa0a6;
+}
+
+.camera-icon{
+    position: relative;
+    right: 80px;
+    color: #9aa0a6;
+}
+
+
+.button-area{
+    margin-top: 0px;
+    padding-top:0;
+    display:flex;
+    justify-content:center;
+    gap:0px;
+
+}
+
+.button-style{
+    height:36px;
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-family: arial,sans-serif;
+    padding:0 16px;
+    margin:11px 4px;
+}
+
+.button-style:hover{
+    box-shadow:0 1px 1px rgb( 0 0 0 / 10%);
+    background-color: #f8f9fa;
+    border:1px solid #dadce0;
+    color: #202124;
+}
+
+.language{
+    text-decoration: none;
+    padding: 0 3px;
+    color: #1a0dab;
+}
+
+.language:hover{
+    text-decoration: underline;
+}
+
+.footer{
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background:#f2f2f2;
+    font-size: 14px;
+}
+
+.first-line{
+    padding: 15px 30px;
+    color: rgba(0,0,0,.54);
+}
+
+.second-line{
+    padding: 15px 30px;
+    border-top: 1px solid #dadce0; 
+    font-size: 15px;
+    color: rgba(0,0,0,.54);
+}
+
+.second-line-second{
+    float:right;
+}
+
+.footer-item{
+    text-decoration: none ;
+    color: rgba(0,0,0,.54);
+    margin-right: 20px;
+    white-space: nowrap;
+}
